@@ -1,7 +1,5 @@
 ﻿# 404 Code for Windows
 
-[Made by AHM3D Labs](https://ahm3d.app/)
-
 Chat, code and draw with many AI models in one place. The app adds the Pilot, your own files, and your own Claude or ChatGPT plan to what the website does.
 
 - **Download:** [404-Code-Setup.exe](https://github.com/ahmeddoesai/ahmed-code-app/releases/latest/download/404-Code-Setup.exe)
